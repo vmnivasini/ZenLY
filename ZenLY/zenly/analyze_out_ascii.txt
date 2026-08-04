@@ -1,0 +1,15 @@
+Analyzing zenly...                                              
+
+  error - Target of URI doesn't exist: '../data/auth_service.dart' - lib\features\auth\ui\login_screen.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'authServiceProvider' - lib\features\auth\ui\login_screen.dart:29:17 - undefined_identifier
+  error - Undefined name 'authServiceProvider' - lib\features\auth\ui\login_screen.dart:48:22 - undefined_identifier
+  error - Target of URI doesn't exist: '../data/auth_service.dart' - lib\features\auth\ui\register_screen.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'authServiceProvider' - lib\features\auth\ui\register_screen.dart:32:17 - undefined_identifier
+  error - Undefined name 'authServiceProvider' - lib\features\auth\ui\register_screen.dart:63:17 - undefined_identifier
+  error - Target of URI doesn't exist: '../../auth/data/auth_service.dart' - lib\features\owner\ui\owner_dashboard_screen.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'authServiceProvider' - lib\features\owner\ui\owner_dashboard_screen.dart:18:30 - undefined_identifier
+  error - Target of URI doesn't exist: '../../auth/data/auth_service.dart' - lib\features\profile\ui\profile_screen.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'authServiceProvider' - lib\features\profile\ui\profile_screen.dart:14:16 - undefined_identifier
+  error - Target of URI doesn't exist: '../../auth/data/auth_service.dart' - lib\features\workspaces\ui\home_screen.dart:5:8 - uri_does_not_exist
+  error - Undefined name 'authServiceProvider' - lib\features\workspaces\ui\home_screen.dart:22:30 - undefined_identifier
+
